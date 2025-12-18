@@ -1,0 +1,29 @@
+# http://wiki.ros.org/costmap_2d/flat
+
+obstacle_range: 3.0 #(m)
+raytrace_range: 3.5  # (m)
+
+
+footprint: [[-0.2, -0.2], [-0.2, 0.2], [0.2, 0.2], [0.2, -0.2]]
+
+
+map_type: costmap
+
+plugins:
+  - {name: static_layer, type: "costmap_2d::StaticLayer"}
+  - {name: obstacle_layer, type: "costmap_2d::ObstacleLayer"}
+  - {name: inflation_layer, type: "costmap_2d::InflationLayer"}
+
+static_layer:
+  map_topic: /map
+  subscribe_to_updates: true
+
+obstacle_layer:
+    observation_sources: laser_scan_sensor
+    footprint_clearing_enabled: true
+    laser_scan_sensor: {sensor_frame: rp_lidar, data_type: LaserScan, topic: /scan, marking: true, clearing: true}
+
+inflation_layer:
+  enabled: true
+  cost_scaling_factor: 2
+  inflation_radius: 0.6

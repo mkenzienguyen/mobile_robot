@@ -1,0 +1,16 @@
+ekf_localization_node:
+    two_d_mode: true
+    frequency: 50.0
+    
+    # Cấu hình odom
+    odom0: odom
+    odom0_config: [true,  true,  false,
+                  false, false, false,  # Tắt yaw từ odom
+                  true,  true,  false]
+    
+    # Cấu hình IMU
+    imu0: imu/data
+    imu0_config: [false, false, false,
+                 false, false, true,   # Chỉ dùng yaw từ IMU
+                 false, false, false,
+                 false, false, false]

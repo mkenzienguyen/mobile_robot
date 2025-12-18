@@ -1,0 +1,26 @@
+joint_state_controller:
+  type: joint_state_controller/JointStateController
+  publish_rate: 50
+
+diff_drive_controller:
+  type: diff_drive_controller/DiffDriveController
+  left_wheel: 'rear_left_wheel_joint'
+  right_wheel: 'rear_right_wheel_joint'
+  wheel_separation: 0.4544
+  wheel_radius: 0.1
+  publish_rate: 30.0
+  odom_frame_id: 'odom'
+  base_frame_id: 'base_footprint'
+  enable_odom_tf: true
+  velocity_rolling_window_size: 10
+  cmd_vel_timeout: 0.5
+  linear:
+    x:
+      has_velocity_limits: true
+      max_velocity: 0.5
+      min_velocity: -0.5
+  angular:
+    z:
+      has_velocity_limits: true
+      max_velocity: 1.0
+      min_velocity: -1.0

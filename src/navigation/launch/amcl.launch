@@ -1,0 +1,13 @@
+<launch>
+  <node name="map_server" pkg="map_server" type="map_server" 
+        args="$(find navigation)/maps/map_phong.yaml"/>
+
+  <arg name="scan_topic"     default="/scan"/>
+  <arg name="initial_pose_x" default="-1.0"/>
+  <arg name="initial_pose_y" default="-2.0"/>
+  <arg name="initial_pose_a" default="0.0"/>
+  <arg name="use_map_topic"   default="true"/>
+  <arg name="odom_frame_id"   default="/odom"/>
+  <arg name="base_frame_id"   default="/base_footprint"/>
+  <arg name="global_frame_id" default="/map"/>
+</launch>

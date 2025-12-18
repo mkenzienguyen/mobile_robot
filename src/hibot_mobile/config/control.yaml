@@ -1,0 +1,31 @@
+robot_base_velocity_controller:
+  type: "diff_drive_controller/DiffDriveController"
+  left_wheel: ['rear_left_wheel_joint']
+  right_wheel: ['rear_right_wheel_joint']
+  publish_rate: 50
+  pose_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.03]
+  twist_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.03]
+  cmd_vel_timeout: 0.5
+  wheel_separation: 0.4544  # (0.22709 + 0.22731) - cập nhật theo URDF
+  wheel_radius: 0.0625     # Cập nhật theo kích thước thực tế
+  base_frame_id: base_link
+  odom_frame_id: odom
+  enable_odom_tf: true
+  
+  # PID parameters
+  left_wheel_joint: {p: 200.0, i: 50.0, d: 0.1, i_clamp: 10.0}
+  right_wheel_joint: {p: 200.0, i: 50.0, d: 0.1, i_clamp: 10.0}
+  
+  # Velocity limits
+  linear:
+    x:
+      has_velocity_limits: true
+      max_velocity: 2.0
+      has_acceleration_limits: true
+      max_acceleration: 3.0
+  angular:
+    z:
+      has_velocity_limits: true
+      max_velocity: 3.0
+      has_acceleration_limits: true
+      max_acceleration: 6.0

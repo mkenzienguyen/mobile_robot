@@ -1,0 +1,15 @@
+digraph G {
+"base_footprint" -> "base_link"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 247.102 sec old)\nBuffer length: 0.000 sec\n"];
+"odom" -> "base_footprint"[label="Broadcaster: /gazebo\nAverage rate: 116.667 Hz\nMost recent transform: 247.096 ( 0.006 sec old)\nBuffer length: 1.260 sec\n"];
+"base_link" -> "imu_link"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 247.102 sec old)\nBuffer length: 0.000 sec\n"];
+"base_link" -> "rp_lidar"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 247.102 sec old)\nBuffer length: 0.000 sec\n"];
+"base_link" -> "front_caster_rotation"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10.833 Hz\nMost recent transform: 247.032 ( 0.070 sec old)\nBuffer length: 1.200 sec\n"];
+"front_caster_rotation" -> "front_caster_wheel"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10.833 Hz\nMost recent transform: 247.032 ( 0.070 sec old)\nBuffer length: 1.200 sec\n"];
+"base_link" -> "rear_left_wheel"[label="Broadcaster: /robot_state_publisher\nAverage rate: 45.886 Hz\nMost recent transform: 247.096 ( 0.006 sec old)\nBuffer length: 1.264 sec\n"];
+"base_link" -> "rear_right_wheel"[label="Broadcaster: /robot_state_publisher\nAverage rate: 45.886 Hz\nMost recent transform: 247.096 ( 0.006 sec old)\nBuffer length: 1.264 sec\n"];
+"map" -> "odom"[label="Broadcaster: /amcl\nAverage rate: 10.919 Hz\nMost recent transform: 247.096 ( 0.006 sec old)\nBuffer length: 1.099 sec\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 247.102"[ shape=plaintext ] ;
+ }->"map";
+}
