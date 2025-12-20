@@ -3,7 +3,7 @@
 ## 🎯 Project Overview
 **BlindNav** is an autonomous mobile robot designed to assist visually impaired individuals through intelligent navigation and robotic guidance.
 
-The system implements the **A\*** (A-Star) search algorithm for optimal path planning in known or semi-dynamic environments and is integrated with **ROS (Robot Operating System)** for reliable control, localization, and sensor fusion.
+The system implements the **A\*** (A-Star) search algorithm for optimal path planning in known or dynamic environments and is integrated with **ROS (Robot Operating System)** for reliable control, localization, and sensor fusion.
 
 ---
 
@@ -36,9 +36,9 @@ Autonomous navigation with ROS Navigation Stack and A* path planning to avoid mo
 ▶️ [Watch navigation demo (Google Drive)](https://drive.google.com/file/d/1jLP9Gn4Nwg2wjg0W36xklLFZudq1ZTcv/view)
 
 ### Latest Navigation Test – Static & Dynamic Obstacles
-📹 *Comprehensive navigation evaluation*  
+*Comprehensive navigation evaluation*  
 This video presents the **latest experimental results** of the robot navigating in environments with both **static obstacles** (walls, fixed objects) and **dynamic obstacles** (moving humans/objects).
 
-The navigation system leverages the **ROS Navigation Stack**, including **AMCL localization**, **local/global costmaps**, and **A\*** path planning to dynamically replan paths and safely reach target goals under varying obstacle conditions.
+The navigation system leverages the **ROS Navigation Stack**, including **local/global costmaps**, and **A\*** path planning to dynamically replan paths and safely reach target goals under varying obstacle conditions.
 
 ▶️ [Watch latest navigation test (Google Drive)](https://drive.google.com/file/d/1z34ImLULJmGYsulZVsoVsWk-a_l2lOe4/view)
