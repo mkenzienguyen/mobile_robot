@@ -41,4 +41,4 @@ This video presents the **latest experimental results** of the robot navigating 
 
 The navigation system leverages the **ROS Navigation Stack**, including **AMCL localization**, **local/global costmaps**, and **A\*** path planning to dynamically replan paths and safely reach target goals under varying obstacle conditions.
 
-▶️ [Watch latest navigation test (Google Drive)]([PASTE_YOUR_NEW_VIDEO_LINK_HERE](https://drive.google.com/file/d/1z34ImLULJmGYsulZVsoVsWk-a_l2lOe4/view))
+▶️ [Watch latest navigation test (Google Drive)](https://drive.google.com/file/d/1z34ImLULJmGYsulZVsoVsWk-a_l2lOe4/view)
